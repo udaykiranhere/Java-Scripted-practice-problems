@@ -1,3 +1,5 @@
+// Q25. Write a code for each that shows shallow copy and deep copy
+
 // shallow copy
 let obj1 = {
     name: "udaykiran",
